@@ -1,23 +1,23 @@
 ticker,name,shares,avg_cost_fifo,cost_basis_fifo,last_price,market_value,weight,unrealized_pnl,return_pct,sector,region,theme,price_asof
-UCO,ProShares Ultra Bloomberg Crude Oil,900,48.8207,43938.60,48.3100,43479.00,0.164234,-459.60,-0.010460,Commodity/Energy,US,Crude Oil (2x leveraged),2026-11-30
-SVXY,ProShares Short VIX Short-Term Futures,600,50.5000,30300.00,53.6000,32160.00,0.121479,1860.00,0.061386,Volatility,US,Short Volatility,2026-11-30
-XOP,SPDR S&P Oil & Gas E&P ETF,150,177.6449,26646.74,171.9900,25798.50,0.097449,-848.24,-0.031833,Energy,US,Oil & Gas Producers,2026-11-30
-TCHI,iShares MSCI China Multisector Tech ETF,820,19.9048,16321.90,17.6750,14493.50,0.054747,-1828.40,-0.112021,Technology,International,China Tech,2026-11-27
-BNO,US Brent Oil Fund,200,42.1750,8435.00,59.3900,11878.00,0.044867,3443.00,0.408180,Commodity/Energy,US,Crude Oil (beta),2026-11-30
-PBR,Petrobras,700,13.7891,9652.40,16.7700,11739.00,0.044342,2086.60,0.216174,Energy,International,Oil & Gas Producers,2026-11-30
-YPF,YPF S.A.,300,37.3967,11219.00,33.1100,9933.00,0.037520,-1286.00,-0.114627,Energy,International,Oil & Gas Producers,2026-11-30
-VIST,Vista Energy,180,66.9456,12050.20,51.9300,9347.40,0.035308,-2702.80,-0.224295,Energy,International,Oil & Gas Producers,2026-11-30
-BG,Bunge Global,100,113.9190,11391.90,89.4300,8943.00,0.033781,-2448.90,-0.214969,Agriculture,US,Agribusiness,2026-11-30
-PBF,PBF Energy,150,77.5567,11633.50,59.0500,8857.50,0.033458,-2776.00,-0.238621,Energy,US,Refining,2026-11-30
-EQNR,Equinor ASA,220,38.0595,8373.08,39.5000,8690.00,0.032825,316.92,0.037850,Energy,International,Oil & Gas Producers,2026-11-30
-BVN,Compania de Minas Buenaventura S.A.A.,400,19.4274,7770.96,21.5300,8612.00,0.032530,841.04,0.108229,Basic Materials,International,Metals & Mining,2026-11-30
-CIG,Companhia Energetica de Minas Gerais (CEMIG),4000,1.9125,7650.00,2.0300,8120.00,0.030672,470.00,0.061438,Energy,International,Brazil Utility,2026-11-30
-ITUB,Itau Unibanco Holding S.A.,700,7.6691,5368.37,7.8100,5467.00,0.020651,98.63,0.018372,Financials,International,Brazil Financials,2026-11-30
-PAGS,PagSeguro Digital,600,10.0712,6042.75,8.7300,5238.00,0.019786,-804.75,-0.133176,Financials,International,Payments/Fintech,2026-11-30
-NU,Nu Holdings,400,14.7980,5919.19,12.9700,5188.00,0.019597,-731.19,-0.123529,Financials,International,Digital Banking,2026-11-30
-KWEB,KraneShares CSI China Internet ETF,200,20.7500,4150.00,21.8300,4366.00,0.016492,216.00,0.052048,Country Equity,International,China Internet,2026-11-30
-INTR,Inter & Co,800,5.5769,4461.52,4.7600,3808.00,0.014384,-653.52,-0.146479,Financials,International,Digital Banking,2026-11-30
-HAFN,Hafnia Limited,370,8.8275,3266.18,9.1100,3370.70,0.012732,104.52,0.032002,Shipping,International,Product Tanker Shipping,2026-11-30
-STNG,Scorpio Tankers Inc.,40,80.1100,3204.40,81.1000,3244.00,0.012254,39.60,0.012358,Shipping,International,Product Tanker Shipping,2026-11-30
-ASC,Ardmore Shipping Corporation,170,17.9700,3054.90,18.3900,3126.30,0.011809,71.40,0.023372,Shipping,International,Product Tanker Shipping,2026-11-30
-STNE,StoneCo,300,12.1962,3658.87,8.4100,2523.00,0.009530,-1135.87,-0.310442,Financials,International,Payments/Fintech,2026-11-30
+UCO,ProShares Ultra Bloomberg Crude Oil,900,48.8207,43938.60,51.4200,46278.00,0.170912,2339.40,0.053242,Commodity/Energy,US,Crude Oil (2x leveraged),2026-12-01
+SVXY,ProShares Short VIX Short-Term Futures,600,50.5000,30300.00,55.6400,33384.00,0.123292,3084.00,0.101782,Volatility,US,Short Volatility,2026-12-01
+XOP,SPDR S&P Oil & Gas E&P ETF,150,177.6449,26646.74,175.1900,26278.50,0.097051,-368.24,-0.013819,Energy,US,Oil & Gas Producers,2026-12-01
+TCHI,iShares MSCI China Multisector Tech ETF,820,19.9048,16321.90,17.9930,14754.26,0.054490,-1567.64,-0.096045,Technology,International,China Tech,2026-11-30
+BNO,US Brent Oil Fund,200,42.1750,8435.00,61.9600,12392.00,0.045766,3957.00,0.469117,Commodity/Energy,US,Crude Oil (beta),2026-12-01
+PBR,Petrobras,700,13.7891,9652.40,16.8700,11809.00,0.043613,2156.60,0.223426,Energy,International,Oil & Gas Producers,2026-12-01
+YPF,YPF S.A.,300,37.3967,11219.00,34.4900,10347.00,0.038213,-872.00,-0.077725,Energy,International,Oil & Gas Producers,2026-12-01
+VIST,Vista Energy,180,66.9456,12050.20,52.8600,9514.80,0.035140,-2535.40,-0.210403,Energy,International,Oil & Gas Producers,2026-12-01
+BG,Bunge Global,100,113.9190,11391.90,92.1700,9217.00,0.034040,-2174.90,-0.190916,Agriculture,US,Agribusiness,2026-12-01
+PBF,PBF Energy,150,77.5567,11633.50,60.3600,9054.00,0.033438,-2579.50,-0.221730,Energy,US,Refining,2026-12-01
+EQNR,Equinor ASA,220,38.0595,8373.08,40.2500,8855.00,0.032703,481.92,0.057556,Energy,International,Oil & Gas Producers,2026-12-01
+BVN,Compania de Minas Buenaventura S.A.A.,400,19.4274,7770.96,21.7200,8688.00,0.032086,917.04,0.118009,Basic Materials,International,Metals & Mining,2026-12-01
+CIG,Companhia Energetica de Minas Gerais (CEMIG),4000,1.9125,7650.00,2.0000,8000.00,0.029545,350.00,0.045752,Energy,International,Brazil Utility,2026-12-01
+ITUB,Itau Unibanco Holding S.A.,700,7.6691,5368.37,7.5400,5278.00,0.019492,-90.37,-0.016834,Financials,International,Brazil Financials,2026-12-01
+PAGS,PagSeguro Digital,600,10.0712,6042.75,8.6400,5184.00,0.019145,-858.75,-0.142112,Financials,International,Payments/Fintech,2026-12-01
+NU,Nu Holdings,400,14.7980,5919.19,12.9000,5160.00,0.019057,-759.19,-0.128259,Financials,International,Digital Banking,2026-12-01
+KWEB,KraneShares CSI China Internet ETF,200,20.7500,4150.00,21.7100,4342.00,0.016036,192.00,0.046265,Country Equity,International,China Internet,2026-12-01
+INTR,Inter & Co,800,5.5769,4461.52,4.6900,3752.00,0.013857,-709.52,-0.159031,Financials,International,Digital Banking,2026-12-01
+HAFN,Hafnia Limited,370,8.8275,3266.18,9.0200,3337.40,0.012326,71.22,0.021807,Shipping,International,Product Tanker Shipping,2026-12-01
+STNG,Scorpio Tankers Inc.,40,80.1100,3204.40,80.9300,3237.20,0.011955,32.80,0.010236,Shipping,International,Product Tanker Shipping,2026-12-01
+ASC,Ardmore Shipping Corporation,170,17.9700,3054.90,18.3600,3121.20,0.011527,66.30,0.021703,Shipping,International,Product Tanker Shipping,2026-12-01
+STNE,StoneCo,300,12.1962,3658.87,8.0900,2427.00,0.008963,-1231.87,-0.336680,Financials,International,Payments/Fintech,2026-12-01
