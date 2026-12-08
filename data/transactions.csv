@@ -608,3 +608,4 @@ date,ticker,name,action,quantity,price,fees,cash_flow,shares_delta,era
 2026-11-23,KWEB,KraneShares CSI China Internet ETF,Sell,200,21.5501,0.00,4310.02,-200,model era
 2026-11-23,SVXY,ProShares Short VIX Short-Term Futures,Buy,300,51.5000,0.00,-15450.00,300,model era
 2026-11-23,UCO,ProShares Ultra Bloomberg Crude Oil,Buy,200,45.9930,0.00,-9198.60,200,model era
+2026-12-04,SVXY,ProShares Short VIX Short-Term Futures,Sell,600,54.7700,0.00,32862.00,-600,model era
