@@ -1,25 +1,25 @@
 metric,value
 inception,2023-11-30
 initial_capital,170635.08
-cash,59308.16
-securities_market_value,188816.20
-nav,248124.36
+cash,59201.16
+securities_market_value,188995.10
+nav,248196.26
 total_income_to_date,16705.63
-total_realized_gains,86276.21
-total_return_incl_income,0.454123
+total_realized_gains,85352.61
+total_return_incl_income,0.454544
 num_positions,21
-cash_weight,0.239026
+cash_weight,0.238526
 minimum_cash,-75066.11
 minimum_cash_date,2024-08-14
 peak_margin_borrowing_pct_of_initial_capital,0.439922
-region_International,0.401030
-region_US,0.359944
-sector_Energy,0.305689
-sector_Commodity/Energy,0.200807
-sector_Financials,0.077348
-sector_Technology,0.056033
-sector_Shipping,0.035922
-sector_Agriculture,0.034773
-sector_Basic Materials,0.032887
-sector_Country Equity,0.017515
-region_Cash,0.239026
+region_International,0.426142
+region_US,0.335332
+sector_Energy,0.306322
+sector_Commodity/Energy,0.200748
+sector_Financials,0.077326
+sector_Technology,0.056017
+sector_Shipping,0.035911
+sector_Agriculture,0.034763
+sector_Basic Materials,0.032877
+sector_Country Equity,0.017510
+region_Cash,0.238526
