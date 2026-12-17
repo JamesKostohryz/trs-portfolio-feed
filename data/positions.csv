@@ -1,27 +1,27 @@
 ticker,name,shares,avg_cost_fifo,cost_basis_fifo,last_price,market_value,weight,unrealized_pnl,return_pct,sector,region,theme,price_asof
-UCO,ProShares Ultra Bloomberg Crude Oil,900,48.8207,43938.60,45.4100,40869.00,0.162911,-3069.60,-0.069861,Commodity/Energy,US,Crude Oil (2x leveraged),2026-12-16
-XOP,SPDR S&P Oil & Gas E&P ETF,110,178.2467,19607.14,152.8200,16810.20,0.067008,-2796.94,-0.142649,Energy,US,Oil & Gas Producers,2026-12-16
-TCHI,iShares MSCI China Multisector Tech ETF,820,19.9048,16321.90,16.9550,13903.10,0.055420,-2418.80,-0.148194,Technology,International,China Tech,2026-12-15
-PBR,Petrobras,850,14.0258,11921.90,15.1400,12869.00,0.051298,947.10,0.079442,Energy,International,Oil & Gas Producers,2026-12-16
-YPF,YPF S.A.,360,36.7847,13242.50,33.7600,12153.60,0.048446,-1088.90,-0.082228,Energy,International,Oil & Gas Producers,2026-12-16
-BNO,US Brent Oil Fund,200,42.1750,8435.00,56.8000,11360.00,0.045283,2925.00,0.346769,Commodity/Energy,US,Crude Oil (beta),2026-12-16
-VIST,Vista Energy,220,63.5464,13980.20,48.5000,10670.00,0.042532,-3310.20,-0.236778,Energy,International,Oil & Gas Producers,2026-12-16
-SPCX,Space Exploration Technologies Corp,70,151.5640,10609.48,151.5640,10609.48,0.042291,0.00,0.000000,Industrials,US,Space & Satellite,2026-12-17
-EWY,iShares MSCI South Korea ETF,80,127.7100,10216.80,127.7100,10216.80,0.040726,0.00,0.000000,Country Equity,International,South Korea Equity,2026-12-17
-AMAT,Applied Materials Inc,30,324.9000,9747.00,324.9000,9747.00,0.038853,0.00,0.000000,Technology,US,Semiconductor Equipment,2026-12-17
-GOOG,Alphabet Inc,35,275.8500,9654.75,275.8500,9654.75,0.038485,0.00,0.000000,Technology,US,Mega-cap Technology,2026-12-17
-BG,Bunge Global,100,113.9190,11391.90,86.3500,8635.00,0.034421,-2756.90,-0.242005,Agriculture,US,Agribusiness,2026-12-16
-PBF,PBF Energy,150,77.5567,11633.50,54.7400,8211.00,0.032730,-3422.50,-0.294193,Energy,US,Refining,2026-12-16
-BVN,Compania de Minas Buenaventura S.A.A.,400,19.4274,7770.96,20.0600,8024.00,0.031985,253.04,0.032562,Basic Materials,International,Metals & Mining,2026-12-16
-EWT,iShares MSCI Taiwan ETF,100,80.1500,8015.00,80.1500,8015.00,0.031949,0.00,0.000000,Country Equity,International,Taiwan Equity,2026-12-17
-EQNR,Equinor ASA,220,38.0595,8373.08,35.5900,7829.80,0.031211,-543.28,-0.064884,Energy,International,Oil & Gas Producers,2026-12-16
-CIG,Companhia Energetica de Minas Gerais (CEMIG),4000,1.9125,7650.00,1.8900,7560.00,0.030135,-90.00,-0.011765,Energy,International,Brazil Utility,2026-12-16
-NU,Nu Holdings,400,14.7980,5919.19,12.3200,4928.00,0.019644,-991.19,-0.167454,Financials,International,Digital Banking,2026-12-16
-ITUB,Itau Unibanco Holding S.A.,700,7.6691,5368.37,6.5300,4571.00,0.018221,-797.37,-0.148531,Financials,International,Brazil Financials,2026-12-16
-PAGS,PagSeguro Digital,600,10.0712,6042.75,7.4200,4452.00,0.017746,-1590.75,-0.263249,Financials,International,Payments/Fintech,2026-12-16
-KWEB,KraneShares CSI China Internet ETF,200,20.7500,4150.00,21.6500,4330.00,0.017260,180.00,0.043373,Country Equity,International,China Internet,2026-12-16
-HAFN,Hafnia Limited,370,8.8275,3266.18,9.1400,3381.80,0.013480,115.62,0.035401,Shipping,International,Product Tanker Shipping,2026-12-16
-INTR,Inter & Co,800,5.5769,4461.52,3.8300,3064.00,0.012214,-1397.52,-0.313239,Financials,International,Digital Banking,2026-12-16
-STNG,Scorpio Tankers Inc.,40,80.1100,3204.40,73.7300,2949.20,0.011756,-255.20,-0.079640,Shipping,International,Product Tanker Shipping,2026-12-16
-ASC,Ardmore Shipping Corporation,170,17.9700,3054.90,17.2600,2934.20,0.011696,-120.70,-0.039510,Shipping,International,Product Tanker Shipping,2026-12-16
-STNE,StoneCo,300,12.1962,3658.87,7.1700,2151.00,0.008574,-1507.87,-0.412113,Financials,International,Payments/Fintech,2026-12-16
+UCO,ProShares Ultra Bloomberg Crude Oil,900,48.8207,43938.60,47.2499,42524.91,0.164813,-1413.69,-0.032174,Commodity/Energy,US,Crude Oil (2x leveraged),2026-12-17
+XOP,SPDR S&P Oil & Gas E&P ETF,110,178.2467,19607.14,156.7400,17241.40,0.066822,-2365.74,-0.120657,Energy,US,Oil & Gas Producers,2026-12-17
+TCHI,iShares MSCI China Multisector Tech ETF,820,19.9048,16321.90,17.1110,14031.02,0.054380,-2290.88,-0.140356,Technology,International,China Tech,2026-12-16
+PBR,Petrobras,850,14.0258,11921.90,15.8700,13489.50,0.052281,1567.60,0.131489,Energy,International,Oil & Gas Producers,2026-12-17
+YPF,YPF S.A.,360,36.7847,13242.50,36.0200,12967.20,0.050257,-275.30,-0.020789,Energy,International,Oil & Gas Producers,2026-12-17
+BNO,US Brent Oil Fund,200,42.1750,8435.00,58.6000,11720.00,0.045423,3285.00,0.389449,Commodity/Energy,US,Crude Oil (beta),2026-12-17
+VIST,Vista Energy,220,63.5464,13980.20,51.3100,11288.20,0.043749,-2692.00,-0.192558,Energy,International,Oil & Gas Producers,2026-12-17
+SPCX,Space Exploration Technologies Corp,70,151.5640,10609.48,152.4100,10668.70,0.041348,59.22,0.005582,Industrials,US,Space & Satellite,2026-12-17
+EWY,iShares MSCI South Korea ETF,80,127.7100,10216.80,128.7800,10302.40,0.039929,85.60,0.008378,Country Equity,International,South Korea Equity,2026-12-17
+AMAT,Applied Materials Inc,30,324.9000,9747.00,326.5700,9797.10,0.037970,50.10,0.005140,Technology,US,Semiconductor Equipment,2026-12-17
+GOOG,Alphabet Inc,35,275.8500,9654.75,275.2900,9635.15,0.037343,-19.60,-0.002030,Technology,US,Mega-cap Technology,2026-12-17
+BG,Bunge Global,100,113.9190,11391.90,87.8700,8787.00,0.034056,-2604.90,-0.228662,Agriculture,US,Agribusiness,2026-12-17
+PBF,PBF Energy,150,77.5567,11633.50,58.5100,8776.50,0.034015,-2857.00,-0.245584,Energy,US,Refining,2026-12-17
+BVN,Compania de Minas Buenaventura S.A.A.,400,19.4274,7770.96,20.6800,8272.00,0.032060,501.04,0.064476,Basic Materials,International,Metals & Mining,2026-12-17
+EQNR,Equinor ASA,220,38.0595,8373.08,36.7900,8093.80,0.031369,-279.28,-0.033355,Energy,International,Oil & Gas Producers,2026-12-17
+EWT,iShares MSCI Taiwan ETF,100,80.1500,8015.00,80.3000,8030.00,0.031122,15.00,0.001871,Country Equity,International,Taiwan Equity,2026-12-17
+CIG,Companhia Energetica de Minas Gerais (CEMIG),4000,1.9125,7650.00,1.9400,7760.00,0.030075,110.00,0.014379,Energy,International,Brazil Utility,2026-12-17
+NU,Nu Holdings,400,14.7980,5919.19,12.6400,5056.00,0.019595,-863.19,-0.145829,Financials,International,Digital Banking,2026-12-17
+ITUB,Itau Unibanco Holding S.A.,700,7.6691,5368.37,6.7100,4697.00,0.018204,-671.37,-0.125060,Financials,International,Brazil Financials,2026-12-17
+PAGS,PagSeguro Digital,600,10.0712,6042.75,7.5700,4542.00,0.017603,-1500.75,-0.248355,Financials,International,Payments/Fintech,2026-12-17
+KWEB,KraneShares CSI China Internet ETF,200,20.7500,4150.00,21.7900,4358.00,0.016890,208.00,0.050120,Country Equity,International,China Internet,2026-12-17
+HAFN,Hafnia Limited,370,8.8275,3266.18,9.5000,3515.00,0.013623,248.82,0.076182,Shipping,International,Product Tanker Shipping,2026-12-17
+INTR,Inter & Co,800,5.5769,4461.52,4.0000,3200.00,0.012402,-1261.52,-0.282756,Financials,International,Digital Banking,2026-12-17
+ASC,Ardmore Shipping Corporation,170,17.9700,3054.90,17.9700,3054.90,0.011840,0.00,0.000000,Shipping,International,Product Tanker Shipping,2026-12-17
+STNG,Scorpio Tankers Inc.,40,80.1100,3204.40,76.1500,3046.00,0.011805,-158.40,-0.049432,Shipping,International,Product Tanker Shipping,2026-12-17
+STNE,StoneCo,300,12.1962,3658.87,7.2900,2187.00,0.008476,-1471.87,-0.402274,Financials,International,Payments/Fintech,2026-12-17
