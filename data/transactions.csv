@@ -613,3 +613,8 @@ date,ticker,name,action,quantity,price,fees,cash_flow,shares_delta,era
 2026-12-16,VIST,Vista Energy,Buy,40,48.2500,0.00,-1930.00,40,model era
 2026-12-16,XOP,SPDR S&P Oil & Gas E&P ETF,Sell,40,152.9000,0.00,6116.00,-40,model era
 2026-12-16,YPF,YPF S.A.,Buy,60,33.7250,0.00,-2023.50,60,model era
+2026-12-17,AMAT,Applied Materials Inc,Buy,30,324.9000,0.00,-9747.00,30,model era
+2026-12-17,EWT,iShares MSCI Taiwan ETF,Buy,100,80.1500,0.00,-8015.00,100,model era
+2026-12-17,EWY,iShares MSCI South Korea ETF,Buy,80,127.7100,0.00,-10216.80,80,model era
+2026-12-17,GOOG,Alphabet Inc,Buy,35,275.8500,0.00,-9654.75,35,model era
+2026-12-17,SPCX,Space Exploration Technologies Corp,Buy,70,151.5640,0.00,-10609.48,70,model era

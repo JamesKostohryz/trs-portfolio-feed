@@ -6,9 +6,14 @@ PBR,Petrobras,850,14.0258,11921.90,15.1400,12869.00,0.051298,947.10,0.079442,Ene
 YPF,YPF S.A.,360,36.7847,13242.50,33.7600,12153.60,0.048446,-1088.90,-0.082228,Energy,International,Oil & Gas Producers,2026-12-16
 BNO,US Brent Oil Fund,200,42.1750,8435.00,56.8000,11360.00,0.045283,2925.00,0.346769,Commodity/Energy,US,Crude Oil (beta),2026-12-16
 VIST,Vista Energy,220,63.5464,13980.20,48.5000,10670.00,0.042532,-3310.20,-0.236778,Energy,International,Oil & Gas Producers,2026-12-16
+SPCX,Space Exploration Technologies Corp,70,151.5640,10609.48,151.5640,10609.48,0.042291,0.00,0.000000,Industrials,US,Space & Satellite,2026-12-17
+EWY,iShares MSCI South Korea ETF,80,127.7100,10216.80,127.7100,10216.80,0.040726,0.00,0.000000,Country Equity,International,South Korea Equity,2026-12-17
+AMAT,Applied Materials Inc,30,324.9000,9747.00,324.9000,9747.00,0.038853,0.00,0.000000,Technology,US,Semiconductor Equipment,2026-12-17
+GOOG,Alphabet Inc,35,275.8500,9654.75,275.8500,9654.75,0.038485,0.00,0.000000,Technology,US,Mega-cap Technology,2026-12-17
 BG,Bunge Global,100,113.9190,11391.90,86.3500,8635.00,0.034421,-2756.90,-0.242005,Agriculture,US,Agribusiness,2026-12-16
 PBF,PBF Energy,150,77.5567,11633.50,54.7400,8211.00,0.032730,-3422.50,-0.294193,Energy,US,Refining,2026-12-16
 BVN,Compania de Minas Buenaventura S.A.A.,400,19.4274,7770.96,20.0600,8024.00,0.031985,253.04,0.032562,Basic Materials,International,Metals & Mining,2026-12-16
+EWT,iShares MSCI Taiwan ETF,100,80.1500,8015.00,80.1500,8015.00,0.031949,0.00,0.000000,Country Equity,International,Taiwan Equity,2026-12-17
 EQNR,Equinor ASA,220,38.0595,8373.08,35.5900,7829.80,0.031211,-543.28,-0.064884,Energy,International,Oil & Gas Producers,2026-12-16
 CIG,Companhia Energetica de Minas Gerais (CEMIG),4000,1.9125,7650.00,1.8900,7560.00,0.030135,-90.00,-0.011765,Energy,International,Brazil Utility,2026-12-16
 NU,Nu Holdings,400,14.7980,5919.19,12.3200,4928.00,0.019644,-991.19,-0.167454,Financials,International,Digital Banking,2026-12-16
